@@ -1,0 +1,61 @@
+{
+  "relate_version": "1.6.0",
+  "before": {
+    "checkpoint": "ab0db41273ee61a90b03fd506bebcf9e8b75d63884d08c5b98884ef3fc476e6f",
+    "fact": {
+      "customer": "Apple",
+      "evidence": "https://s21.q4cdn.com/307563939/files/doc_financials/2025/q4/b4a3a88d-24f7-49d1-af85-08506368f8d6.pdf#page=5",
+      "locator": "Form 10-K, Item 1, Customers",
+      "period": "FY2025",
+      "share_percent": "87",
+      "state": "seeded fiscal-year error",
+      "supplier": "Cirrus Logic"
+    },
+    "report": {
+      "assumption": "Apple-derived sales change by -10%; all other sales held fixed.",
+      "kind": "Illustrative sensitivity",
+      "supplier_sales_change_percent": "-8.7"
+    }
+  },
+  "after": {
+    "checkpoint": "06b115e9b87acd8df02e7c783078911219486fce3013356bad3fd61b0e2830df",
+    "fact": {
+      "customer": "Apple",
+      "evidence": "https://s21.q4cdn.com/307563939/files/doc_financials/2025/q4/b4a3a88d-24f7-49d1-af85-08506368f8d6.pdf#page=5",
+      "locator": "Form 10-K, Item 1, Customers",
+      "period": "FY2025",
+      "share_percent": "89",
+      "state": "matched FY2025 filing",
+      "supplier": "Cirrus Logic"
+    },
+    "report": {
+      "assumption": "Apple-derived sales change by -10%; all other sales held fixed.",
+      "kind": "Illustrative sensitivity",
+      "supplier_sales_change_percent": "-8.9"
+    }
+  },
+  "trace": [
+    {
+      "steps": [
+        "concentration",
+        "sensitivity",
+        "supplier-report"
+      ]
+    }
+  ],
+  "reran": [
+    "sensitivity",
+    "supplier-report"
+  ],
+  "reused": [
+    "currency-note",
+    "metadata-report"
+  ],
+  "full_recompute": [
+    "currency-note",
+    "metadata-report",
+    "sensitivity",
+    "supplier-report"
+  ],
+  "full_parity": true
+}
